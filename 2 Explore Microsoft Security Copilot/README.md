@@ -155,6 +155,23 @@ Select the Home to return to the landing page.
 <img width="1516" height="822" alt="image" src="https://github.com/user-attachments/assets/96fd9ad6-666e-4e45-8363-d081864f9c77" />
 <img width="1516" height="820" alt="image" src="https://github.com/user-attachments/assets/27df2953-97c8-4550-ae86-185cea9fcf24" />
 <img width="1514" height="820" alt="image" src="https://github.com/user-attachments/assets/91508bcc-6407-4dc8-8a50-6f22bb56c12d" />
+<img width="1502" height="821" alt="image" src="https://github.com/user-attachments/assets/5805ec50-47f0-4764-a7e5-c73bf91af9bd" />
+<img width="1517" height="819" alt="image" src="https://github.com/user-attachments/assets/5213c7ae-e4e4-4474-b924-a74d3548e4c1" />
+<img width="1516" height="818" alt="image" src="https://github.com/user-attachments/assets/7effc9f9-e8f2-4af4-b937-fec01f70f99f" />
+<img width="1518" height="820" alt="image" src="https://github.com/user-attachments/assets/d9c6a2b0-5789-42b3-b972-0091dc57e437" />
+<img width="1516" height="824" alt="image" src="https://github.com/user-attachments/assets/304d1ba5-2fb3-471e-9ae5-690ba7a3c693" />
+<img width="1515" height="820" alt="image" src="https://github.com/user-attachments/assets/f1217267-93aa-4cc4-be47-a918b6ff2b1a" />
+<img width="1515" height="823" alt="image" src="https://github.com/user-attachments/assets/79b21515-1ba0-4944-b209-57cd417910aa" />
+
+Sub-task 2: Explore access to recent sessions
+In the center of the landing page, there are cards representing your most recent sessions.
+
+The largest card is your last session. Selecting the title of any session card takes you to that session.
+Select View all sessions to go to the My sessions page.
+Select Microsoft Copilot for Security, next to the home menu icon, to return to the landing page.
+
+
+
 
 
 
